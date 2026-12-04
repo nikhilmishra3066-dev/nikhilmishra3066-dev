@@ -26,7 +26,6 @@ HOW TO USE
 ## 👨‍💻 About Me
 
 - 🎓 CSE student at **CGC University**
-- 🔭 Currently building: safeHer
 - 🌱 Learning: **HTML, CSS, JavaScript, React, Python**
 - 🎯 Goals: **Open source, GSoC, cybersecurity**
 - 🤝 Open to collaborate on web projects and hackathons
